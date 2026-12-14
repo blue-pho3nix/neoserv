@@ -65,6 +65,7 @@ get https://github.com/antonioCoco/JuicyPotatoNG/releases/latest/download/JuicyP
 unzip -o potatoes/JuicyPotatoNG.zip -d potatoes/ >/dev/null 2>&1 && rm -f potatoes/JuicyPotatoNG.zip
 get https://github.com/antonioCoco/RoguePotato/releases/latest/download/RoguePotato.zip     potatoes/RoguePotato.zip
 get https://github.com/Flangvik/SharpCollection/raw/master/NetFramework_4.7_Any/SweetPotato.exe potatoes/SweetPotato.exe
+get https://github.com/ivanitlearning/Juicy-Potato-x86/releases/download/1.2/Juicy.Potato.x86.exe potatoes/Juicy.Potato.x86.exe
 
 echo "=== Shells ==="
 get https://github.com/int0x33/nc.exe/raw/master/nc.exe    shells/nc.exe
