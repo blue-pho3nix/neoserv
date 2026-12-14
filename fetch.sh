@@ -38,10 +38,12 @@ get https://github.com/DominicBreuker/pspy/releases/latest/download/pspy32s  lin
 get https://github.com/DominicBreuker/pspy/releases/latest/download/pspy64s  linux/pspy64s
 get https://github.com/liamg/traitor/releases/latest/download/traitor-amd64  linux/traitor-amd64
 
+
 echo "=== Windows enum scripts ==="
 get https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Privesc/PowerUp.ps1                  windows/PowerUp.ps1
 get https://raw.githubusercontent.com/rasta-mouse/Sherlock/master/Sherlock.ps1                                windows/Sherlock.ps1
 get https://raw.githubusercontent.com/411Hall/JAWS/master/jaws-enum.ps1                                       windows/JAWS.ps1
+get https://github.com/blue-pho3nix/neoserv/blob/main/myfiles/SharpUp.exe                                     windows/SharpUp.exe
 
 echo "=== AD / post-ex ==="
 get https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Recon/PowerView.ps1               ad/PowerView.ps1
@@ -95,6 +97,7 @@ get https://raw.githubusercontent.com/berdav/CVE-2021-4034/main/cve-2021-4034.c 
 get https://raw.githubusercontent.com/AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits/main/exploit-1.c              kernel-exploits/dirtypipe.c
 get https://raw.githubusercontent.com/AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits/main/exploit-2.c               kernel-exploits/dirtypipe-2.c
 get https://raw.githubusercontent.com/FireFart/dirtycow/master/dirty.c                                           kernel-exploits/dirtycow.c
+get https://github.com/blue-pho3nix/neoserv/blob/main/myfiles/cowroot.c                                          kernel-exploits/cowroot.c
 
 echo "=== Tier 1: essential PS/AD tooling ==="
 priv_url=$(curl -fsSL https://api.github.com/repos/itm4n/PrivescCheck/releases/latest | awk -F\" '/browser_download_url.*PrivescCheck.ps1/{print $4; exit}')
