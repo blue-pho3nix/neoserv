@@ -12,9 +12,14 @@ PORT="${1:-80}"
 # privileged ports are still restricted, php/python will print a clear
 # "Permission denied" and you can re-run as: sudo neoserv
 
-ip=$(ip -4 -o addr show tun0 2>/dev/null | awk '{print $4}' | cut -d/ -f1)
+ip=""
+for iface in tun0 ppp0; do
+  ip=$(ip -4 -o addr show "$iface" 2>/dev/null | awk '{print $4}' | cut -d/ -f1 | head -n 1)
+  [ -n "$ip" ] && break
+done
+
 if [ -z "$ip" ]; then
-  echo "[!] tun0 not up. Connect to your lab VPN first (HTB / THM / OffSec / HS)."
+  echo "[!] Neither tun0 nor ppp0 is up. Connect to your lab VPN first (HTB / THM / OffSec / HS)."
   exit 1
 fi
 
